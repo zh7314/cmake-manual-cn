@@ -3,6 +3,11 @@
 
 翻译的官方版本：`3.26.4`
 
+### 译者注
+翻译：ZX  
+博客：https://www.cnblogs.com/zx-admin/  
+翻译问题反馈 QQ: 903464207
+
 
 ### 一些其他资料
 cmake wiki：https://gitlab.kitware.com/cmake/community/-/wikis/home
