@@ -13,6 +13,9 @@ CMake Cookbook中文版：https://www.bookstack.cn/read/CMake-Cookbook/README.md
 
 Modern CMake 简体中文版：https://www.bookstack.cn/read/Modern-CMake-CN-Modern-CMake-zh_CN/08ad6f6237beace2.md
 
+CMake 保姆级教程（上）：https://subingwen.cn/cmake/CMake-primer/  
+CMake 保姆级教程（下）：https://subingwen.cn/cmake/CMake-advanced/
+
 ## 介绍
 CMake是一个管理源代码构建的工具。最初，CMake被设计为各种方言Makefile的生成器，今天CMake生成现代构建系统，如Ninja，以及ide(如Visual Studio和Xcode)的项目文件。
 
