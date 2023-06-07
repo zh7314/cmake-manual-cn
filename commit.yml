@@ -2,10 +2,91 @@
 branches: {
   }
 fileChange:
-  /LICENSE:
-    newFile: !uuid 'a531b6c3f3eec4e3638d5b2ff27c21fead5f06e7'
+  /README.en.md:
+    newFile: null
+    oldFile: !uuid '7d39348586f26b8b87b72bfa112eb9b0c5768917'
+  /README.md:
+    newFile: !uuid 'a9907134e3a0c6ecaf8d80d900568a05311c0a43'
+    oldFile: !uuid 'c73b6d700247f0d0d2739d6d0b6ece6f6313755d'
+  /SUMMARY.md:
+    newFile: !uuid '77ea8ebc133c9c67072c80c50d8cbcbb03694d6b'
     oldFile: null
-gitCommitId: !uuid '1b5be91bb1263535e54909cc3bc52fd5cd23e198'
+  /chapter_1:
+    newFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+    oldFile: null
+  /chapter_1/composer.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_2:
+    newFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+    oldFile: null
+  /chapter_2/composer.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3:
+    newFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+    oldFile: null
+  /chapter_3/composer.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_4:
+    newFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+    oldFile: null
+  /chapter_4/composer.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_5:
+    newFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+    oldFile: null
+  /chapter_5/composer.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_6:
+    newFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+    oldFile: null
+  /chapter_6/composer.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /images:
+    newFile: !uuid '10a69278a1a71afe6bcfada738dd6b698916aa66'
+    oldFile: null
+  /images/chapter_1:
+    newFile: !uuid '52334b525d56d24c3a3c09220819da04374150b0'
+    oldFile: null
+  /images/chapter_1/laravel1.png:
+    newFile: !uuid '244779a9de13356245e6a1b7fb494a3e2ba8b4b0'
+    oldFile: null
+  /images/chapter_2:
+    newFile: !uuid '35d626c96d9bc640b5575406e7a052e605e20e9d'
+    oldFile: null
+  /images/chapter_2/techempower_benchmarks.png:
+    newFile: !uuid '41126c29ef130e6a47ec7c5d0333b1b304e1dfea'
+    oldFile: null
+  /images/chapter_3:
+    newFile: !uuid 'a9388da02b62df313920e592d9246ccf6e6a629a'
+    oldFile: null
+  /images/chapter_3/linux_communication.jpg:
+    newFile: !uuid 'cbf764395a314f374f1bbb5da2a95a0c6485801f'
+    oldFile: null
+  /images/chapter_4:
+    newFile: !uuid 'a9388da02b62df313920e592d9246ccf6e6a629a'
+    oldFile: null
+  /images/chapter_4/linux_communication.jpg:
+    newFile: !uuid 'cbf764395a314f374f1bbb5da2a95a0c6485801f'
+    oldFile: null
+  /images/chapter_5:
+    newFile: !uuid 'a9388da02b62df313920e592d9246ccf6e6a629a'
+    oldFile: null
+  /images/chapter_5/linux_communication.jpg:
+    newFile: !uuid 'cbf764395a314f374f1bbb5da2a95a0c6485801f'
+    oldFile: null
+  /images/chapter_6:
+    newFile: !uuid 'a9388da02b62df313920e592d9246ccf6e6a629a'
+    oldFile: null
+  /images/chapter_6/linux_communication.jpg:
+    newFile: !uuid 'cbf764395a314f374f1bbb5da2a95a0c6485801f'
+    oldFile: null
+gitCommitId: !uuid '090e5f4ec918b0657b21a8feb5b24cba90b5b478'
 renames: {
   }
-revisionId: 2
+revisionId: 3
