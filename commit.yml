@@ -3,9 +3,168 @@ branches: {
   }
 fileChange:
   /README.md:
-    newFile: !uuid 'a1046e84f169d3f59efb948cc088c40bea10d88a'
-    oldFile: !uuid '7047d0495d8cad0588a66e4f18b175ff592a1db6'
-gitCommitId: !uuid '7d1d1b1ffb7d6ef3232a3eab3867215e5ee7c72b'
-renames: {
-  }
-revisionId: 5
+    newFile: !uuid 'aeb08668676e8dacd1f515bed6a11053482904b6'
+    oldFile: !uuid 'a1046e84f169d3f59efb948cc088c40bea10d88a'
+  /SUMMARY.md:
+    newFile: !uuid 'aeb08668676e8dacd1f515bed6a11053482904b6'
+    oldFile: !uuid '77ea8ebc133c9c67072c80c50d8cbcbb03694d6b'
+  /chapter_1:
+    newFile: !uuid '0df4eb0909a461e655bdff6c4c01f1aed58d8fdb'
+    oldFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+  /chapter_1/cmake.1.md:
+    newFile: !uuid '269c376b833deb73e39f7ece6468549077b1166c'
+    oldFile: null
+  /chapter_1/composer.md:
+    newFile: null
+    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+  /chapter_1/cpack.1.md:
+    newFile: !uuid 'ccb294ee559606a64c5b3a8ed00d3da930b83be1'
+    oldFile: null
+  /chapter_1/ctest.1.md:
+    newFile: !uuid '05a8bebdbf16ed69b34dd0494dc4cdc613da767c'
+    oldFile: null
+  /chapter_2:
+    newFile: !uuid '4e94810522c02999806f781552a93638f26377b1'
+    oldFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+  /chapter_2/ccmake.1.md:
+    newFile: !uuid '672b80106f1b717b81a2b551d1a3d2afd89eb596'
+    oldFile: null
+  /chapter_2/cmake-gui.1.md:
+    newFile: !uuid '6f859337325ebeaee0af167e1049d69392a94edd'
+    oldFile: null
+  /chapter_2/composer.md:
+    newFile: null
+    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+  /chapter_3:
+    newFile: !uuid '8eee7a077f2e6f6ccdeb819b7f44cdd7dd8b9801'
+    oldFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+  /chapter_3/cmake-buildsystem.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-commands.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-compile-features.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-configure-log.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-developer.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-env-variables.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-file-api.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-generator-expressions.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-generators.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-language.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-modules.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-packages.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-policies.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-presets.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-properties.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-qt.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-server.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-toolchains.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/cmake-variables.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_3/composer.md:
+    newFile: null
+    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+  /chapter_3/cpack-generators.7.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_4:
+    newFile: !uuid '55284a456be2d2baafd3d3ee2c9bef5b860a6ea3'
+    oldFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+  /chapter_4/composer.md:
+    newFile: null
+    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+  /chapter_4/ide-integration.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_4/importing-exporting.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_4/tutorial.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_4/user-interaction.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_4/using-dependencies.md:
+    newFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+    oldFile: null
+  /chapter_5:
+    newFile: !uuid 'e11631076061c49fd6ab5bc273f8a91adfb9feb6'
+    oldFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+  /chapter_5/composer.md:
+    newFile: null
+    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+  /chapter_5/release.md:
+    newFile: !uuid 'c3ae273412a11389a26b76b3b9283964b4165f0c'
+    oldFile: null
+  /chapter_6:
+    newFile: !uuid 'af1cba03e025927b5ff76206a522c4cb3af7fc94'
+    oldFile: !uuid '54d4b6c9e3e94d2d1851f97733ef0a070ccc6078'
+  /chapter_6/composer.md:
+    newFile: null
+    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
+  /chapter_6/genindex.md:
+    newFile: !uuid '9c4e6a5be1aef1cb70b52bc061bd717ddb989924'
+    oldFile: null
+gitCommitId: !uuid '3fcb0e1420512e3d271d9d6441200e3415ba8446'
+renames:
+  /chapter_3/cmake-buildsystem.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-commands.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-compile-features.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-configure-log.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-developer.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-env-variables.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-file-api.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-generator-expressions.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-generators.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-language.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-modules.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-packages.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-policies.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-presets.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-properties.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-qt.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-server.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-toolchains.7.md: /chapter_3/composer.md
+  /chapter_3/cmake-variables.7.md: /chapter_3/composer.md
+  /chapter_3/cpack-generators.7.md: /chapter_3/composer.md
+  /chapter_4/ide-integration.md: /chapter_4/composer.md
+  /chapter_4/importing-exporting.md: /chapter_4/composer.md
+  /chapter_4/tutorial.md: /chapter_4/composer.md
+  /chapter_4/user-interaction.md: /chapter_4/composer.md
+  /chapter_4/using-dependencies.md: /chapter_4/composer.md
+revisionId: 6
