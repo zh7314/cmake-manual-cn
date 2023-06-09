@@ -2,37 +2,25 @@
 branches: {
   }
 fileChange:
-  /chapter_2:
-    newFile: !uuid '14cc599c90d79df8769f546b4e9b9ab3eb1615a3'
-    oldFile: !uuid '4e94810522c02999806f781552a93638f26377b1'
-  /chapter_2/ccmake.1.md:
-    newFile: !uuid '6f859337325ebeaee0af167e1049d69392a94edd'
-    oldFile: !uuid '672b80106f1b717b81a2b551d1a3d2afd89eb596'
-  /chapter_2/cmake-gui.1.md:
-    newFile: !uuid '672b80106f1b717b81a2b551d1a3d2afd89eb596'
-    oldFile: !uuid '6f859337325ebeaee0af167e1049d69392a94edd'
-  /chapter_3:
-    newFile: !uuid '1280f25e9f0002fa82e011825676be179036c7e5'
-    oldFile: !uuid '8eee7a077f2e6f6ccdeb819b7f44cdd7dd8b9801'
-  /chapter_3/cmake-buildsystem.7.md:
-    newFile: !uuid '2a787dfb258d205341960d22e20ecaadb26cd8cb'
+  /chapter_4:
+    newFile: !uuid '9ad1a219bd29fa8d75d7370829381b544097bae9'
+    oldFile: !uuid '55284a456be2d2baafd3d3ee2c9bef5b860a6ea3'
+  /chapter_4/ide-integration.md:
+    newFile: !uuid 'bbeaf56504f014d30fa807a8f64ec7c476d36f14'
     oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_3/cmake-commands.7.md:
-    newFile: !uuid 'a2e71e9202ccbc040b9f00a5b2a49a72f27080fb'
+  /chapter_4/importing-exporting.md:
+    newFile: !uuid '0e8143f3b20a43b09cde807267ed98fe503f1e03'
     oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_3/cmake-compile-features.7.md:
-    newFile: !uuid '3c352dd8a6f4ae9b0f7298289ed252335f9644b8'
+  /chapter_4/tutorial.md:
+    newFile: !uuid 'de8d4f3c86fc73128f305151f2a295d58523b053'
     oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_3/cmake-configure-log.7.md:
-    newFile: !uuid 'e5eea40735c30466f9649d18dc188f467d8b1264'
+  /chapter_4/user-interaction.md:
+    newFile: !uuid '33713dcf52d989e00c028d7d7f44c22620237185'
     oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_3/cmake-developer.7.md:
-    newFile: !uuid '129b2bb160dcbdf6d8df8374d6e654ebdcd7667c'
+  /chapter_4/using-dependencies.md:
+    newFile: !uuid 'e8d5b5f93bc4b8c2bb192649ab43139c09606b1f'
     oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_3/cmake-env-variables.7.md:
-    newFile: !uuid 'c765ef98414eb03a333347814aad4a8747ea8215'
-    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-gitCommitId: !uuid '59cb85a2ec62610893305f37d92e320e1a837d65'
+gitCommitId: !uuid '82f00429eb6402da7bbe0c3290d731a26fdc31a3'
 renames: {
   }
-revisionId: 7
+revisionId: 8
