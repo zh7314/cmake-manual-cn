@@ -2,25 +2,10 @@
 branches: {
   }
 fileChange:
-  /chapter_4:
-    newFile: !uuid '9ad1a219bd29fa8d75d7370829381b544097bae9'
-    oldFile: !uuid '55284a456be2d2baafd3d3ee2c9bef5b860a6ea3'
-  /chapter_4/ide-integration.md:
-    newFile: !uuid 'bbeaf56504f014d30fa807a8f64ec7c476d36f14'
-    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_4/importing-exporting.md:
-    newFile: !uuid '0e8143f3b20a43b09cde807267ed98fe503f1e03'
-    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_4/tutorial.md:
-    newFile: !uuid 'de8d4f3c86fc73128f305151f2a295d58523b053'
-    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_4/user-interaction.md:
-    newFile: !uuid '33713dcf52d989e00c028d7d7f44c22620237185'
-    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-  /chapter_4/using-dependencies.md:
-    newFile: !uuid 'e8d5b5f93bc4b8c2bb192649ab43139c09606b1f'
-    oldFile: !uuid '2bc959131e7906285bd27a5c0b69ae8011c29cb1'
-gitCommitId: !uuid '82f00429eb6402da7bbe0c3290d731a26fdc31a3'
+  /book.json:
+    newFile: !uuid '084e0c7c7f43f93fbff28e47781cba371d74ac8a'
+    oldFile: null
+gitCommitId: !uuid 'bfad81c834f4df96958201ed20c648157a22250f'
 renames: {
   }
-revisionId: 8
+revisionId: 9
