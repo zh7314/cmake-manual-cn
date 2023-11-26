@@ -32,6 +32,34 @@ CMake广泛用于C和c++语言，但它也可以用于构建其他语言的源�
 
 对于使用CMake开始项目的开发人员来说，`CMake教程`是一个合适的起点。`CMake -buildsystem(7)`手册旨在扩展开发人员维护构建系统的知识，并熟悉可以在CMake中表示的构建目标。`cmake-packages(7)`手册解释了如何创建可以被第三方基于cmake的构建系统轻松使用的包。
 
+## 使用说明
+采用gitbook编写，建议要自己导出html或者pdf，使用node版本`v10.24.1`，过新的版本会导致编译出错，多版本建议是用`nvm`
+
+GitBook生成PDF依赖`calibre`
+
+下载3.x版本，否则在gitbook pdf的过程中会卡住  
+打开3.48.0下载地址: https://download.calibre-ebook.com/3.48.0/
+
+如果还是不能导出pdf，就重启一下，可能是`环境变量`未重新加载
+
+```
+### 安装
+$ npm install gitbook-cli -g
+
+### 安装插件
+$ gitbook install
+
+### 以http服务访问
+$ gitbook serve
+
+### 编译成html方式发布
+$ gitbook build
+
+### 导出pdf
+$ gitbook pdf
+```
+
+
 ## 目录
 
 * [命令行工具]()
